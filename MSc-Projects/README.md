@@ -1,6 +1,6 @@
 # MSc Projects
 
-This folder contains my Masterβ€™s degree projects.
+This folder contains my Master's degree projects.
 
 ## Coursework
 
