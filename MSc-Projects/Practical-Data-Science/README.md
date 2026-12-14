@@ -1,38 +1,11 @@
+[MSc projects](../)
+
 # Practical Data Science
 
-## Overview
-This folder contains assignments and projects completed for the Practical Data Science subject during my MSc studies.
+These notebooks move from visualizing indicators to testing group differences and predicting choice rates. Open a notebook on GitHub for saved output. In Colab, upload the linked inputs and preserve the directory names.
 
-The subject focused on applying data science techniques to real or practical datasets, including data preparation, analysis, visualization, and interpretation of results.
-
-## Topics Covered
-- Data cleaning
-- Data preprocessing
-- Exploratory data analysis
-- Data visualization
-- Statistical analysis
-- Machine learning basics
-- Python for data science
-- Working with datasets
-
-## Tools and Technologies
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- CSV datasets
-
-## Assignments
-Assignments for this subject will be organized in separate folders.
-
-Example structure:
-
-```text
-Practical-Data-Science/
-├── Assignment-1/
-│   └── README.md
-├── Assignment-2/
-│   └── README.md
-└── README.md
+| Project | Focus |
+| --- | --- |
+| [Social and planetary boundaries](Assignment1/) | Compare social shortfalls and ecological overshoot across indicators. |
+| [Age and gender in online media](Assignment2/) | Compare model associations with age judgments in treatment and control groups. |
+| [Predicting choices under uncertainty](Assignment3/) | Estimate how often participants select Gamble B in the choices13k dataset. |

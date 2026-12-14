@@ -1,41 +1,22 @@
-# Assignment 1: Probability and Statistics for Data Science
+[Course overview](../)
 
-## Overview
-This assignment was completed for the Probability and Statistics for Data Science subject during my MSc studies.
+# Sampling and confidence intervals
 
-The assignment focused on probability distributions, statistical estimation, descriptive statistics, confidence intervals, and statistical analysis using R.
+Compare simulated distributions and estimate uncertainty in survey responses.
 
-## Project Purpose
-The purpose of this assignment was to practise the main statistical and probabilistic concepts used in data science, both theoretically and through R programming exercises.
+[Written assignment](Assignment1.docx) | [Simulation script](Exercise5.R) | [Confidence intervals](Exercise6.R)
 
-## Technologies Used
-- R
-- RStudio
-- Probability theory
-- Statistical analysis
-- Descriptive statistics
-- Confidence intervals
-- Simulation
+Exercise 5 compares empirical quantiles with theoretical values for Poisson and exponential samples. Exercise 6 uses 30 observations to estimate mean grades and the proportion satisfied.
 
-## Project Files
-- `Assingment1.docx` — written assignment with theoretical exercises and solutions
-- `Exercise5.R` — R script for simulations and descriptive statistics
-- `Exercise6.R` — R script for confidence intervals and proportion testing
-- `README.md` — project documentation
+Run from the assignment directory with R installed.
 
-## Main Topics
-- Probability density functions
-- Cumulative distribution functions
-- Maximum likelihood estimation
-- Normal distribution
-- Binomial distribution
-- Poisson distribution
-- Exponential distribution
-- Descriptive statistics
-- Confidence intervals
-- Proportion testing
+```sh
+Rscript Exercise5.R
+Rscript Exercise6.R
+```
 
-## Exercise 5
+## Simulation design
+
 This exercise uses R to generate samples from:
 - Poisson distribution with λ = 3
 - Exponential distribution with rate = 1
@@ -50,14 +31,3 @@ The script calculates:
 - A 90% confidence interval for the mean Accounting score
 - The percentage of satisfied students
 - A 95% confidence interval for the satisfaction proportion
-
-## What I Learned
-- How to solve probability and statistics exercises
-- How to use R for statistical simulations
-- How to calculate descriptive statistics
-- How to work with probability distributions
-- How to calculate confidence intervals
-- How to perform proportion testing in R
-
-## Academic Context
-This project was completed as part of my MSc studies in the Probability and Statistics for Data Science subject.

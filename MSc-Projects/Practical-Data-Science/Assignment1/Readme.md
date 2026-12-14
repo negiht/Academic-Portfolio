@@ -1,37 +1,15 @@
-# Assignment 1: Doughnut Economics Data Analysis
+[Course overview](../) | [Notebook](doughnut_assignment.ipynb) | [Open in Colab](https://colab.research.google.com/github/negiht/Academic-Portfolio/blob/main/MSc-Projects/Practical-Data-Science/Assignment1/doughnut_assignment.ipynb)
 
-## Overview
-This assignment was completed for the Practical Data Science subject during my MSc studies.
+# Social and planetary boundaries
 
-The assignment was based on a scientific paper and related repository about Doughnut Economics and social and planetary boundaries. The purpose was to explore the provided material, understand the dataset and analysis context, and work with the assignment notebook.
+Compare social shortfalls and ecological overshoot across indicators.
 
-## Source Material
-The assignment was based on the following publication/repository:
+## Reading the figures
 
-Fanning, A.L. and Raworth, K. (2025). *Doughnut of Social and Planetary Boundaries Monitors a World Out of Balance*, Nature.
+The notebook combines separate indicator files, compares observations across time and builds a circular chart. Check the direction of each measure before comparing changes. Social indicators describe unmet needs, while ecological indicators describe pressure beyond a boundary.
 
-The original repository README mentions that the analysis used R and several packages for data organisation, manipulation, visualisation, time-series analysis, statistical analysis, and data conversion.
+## Inputs
 
-## Project Purpose
-The purpose of this assignment was to practise practical data science skills using real research-based data and analysis material.
+Keep [Social_Foundation](Social_Foundation/) and [Ecological_Celling](Ecological_Celling/) under the working directory. The spelling matches the notebook's file patterns. Use pandas, NumPy, Altair and Matplotlib.
 
-## Technologies Used
-- Python
-- Jupyter Notebook
-- Data analysis
-- Data visualisation
-- Research-based datasets
-
-## Project Files
-- `doughnut_assignment.ipynb` — Jupyter Notebook for the assignment
-- `README.md` — project documentation
-
-## What I Learned
-- How to work with research-based datasets
-- How to understand data science work connected to an academic paper
-- How to document an assignment clearly
-- How to use notebooks for practical data science tasks
-- How data can be used to analyse social and planetary boundaries
-
-## Academic Context
-This project was completed as part of my MSc studies in the Practical Data Science subject.
+Based on Fanning and Raworth (2025), *Doughnut of Social and Planetary Boundaries Monitors a World Out of Balance*, Nature.

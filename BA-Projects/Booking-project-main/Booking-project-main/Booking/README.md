@@ -1,33 +1,20 @@
-# Theater Booking Project
+[Software projects](../../../) / C / POSIX threads
 
-## Overview
-This project was completed during my Bachelor’s degree studies for the Operating Systems course.
+# Theater reservations
 
-The goal was to create a theater booking application using C. The project used threads to simulate multiple users trying to book seats at the same time.
+Simulate customers competing for operators, seats and cashiers while reservations are in progress.
 
-## Project Purpose
-The purpose of this project was to understand how operating systems manage concurrency and how threads can be used in a real application scenario.
+## Follow a booking
 
-## Technologies Used
-- C
-- Threads
-- Operating systems concepts
-- Concurrency
-- Synchronization
+[leitourgika.c](leitourgika.c) starts customer threads and coordinates access to shared resources. Look for the separate condition variables for the phone and payment queues. [leitourgika.h](leitourgika.h) contains the simulation settings.
 
-## Main Features
-- Theater seat booking system
-- Multithreaded execution
-- Simulation of multiple customers booking at the same time
-- Seat availability management
-- Basic synchronization logic
+## Local example
 
-## What I Learned
-- How threads work in C
-- How concurrency problems appear in real applications
-- How to manage shared resources
-- How operating systems handle simultaneous tasks
-- How to structure a C project
+From this directory on a POSIX system with a C compiler, build the simulation and supply the customer count followed by a positive random seed.
 
-## Academic Context
-This project was completed as part of my BA studies in the Operating Systems course.
+```sh
+cc -pthread leitourgika.c -o booking
+./booking 10 42
+```
+
+Thread scheduling can change the order of events between runs.

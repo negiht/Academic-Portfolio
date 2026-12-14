@@ -1,37 +1,10 @@
+[MSc projects](../)
+
 # Probability and Statistics for Data Science
 
-## Overview
-This folder contains assignments and projects completed for the Probability and Statistics for Data Science subject during my MSc studies.
+The first assignment uses simulation and interval estimation in R. The second covers ANOVA, regression and count models in a written report.
 
-The subject focused on the statistical and probabilistic foundations needed for data science, including probability theory, descriptive statistics, inferential statistics, distributions, hypothesis testing, and statistical analysis.
-
-## Topics Covered
-- Probability theory
-- Random variables
-- Probability distributions
-- Descriptive statistics
-- Inferential statistics
-- Hypothesis testing
-- Confidence intervals
-- Correlation and regression
-- Statistical analysis for data science
-
-## Tools and Technologies
-- R
-- RStudio
-- Statistical analysis
-- Data visualization in R
-- Probability and statistics methods
-
-## Assignments
-Assignments for this subject will be organized in separate folders.
-
-Example structure:
-
-```text
-Probability-and-Statistics-for-Data-Science/
-├── Assignment-1/
-│   └── README.md
-├── Assignment-2/
-│   └── README.md
-└── README.md
+| Project | Focus |
+| --- | --- |
+| [Sampling and confidence intervals](Assignment1/) | Compare simulated distributions and estimate uncertainty in survey responses. |
+| [Applied statistical modelling](Assisgment2/) | Choose statistical tests and regression models for five applied questions. |

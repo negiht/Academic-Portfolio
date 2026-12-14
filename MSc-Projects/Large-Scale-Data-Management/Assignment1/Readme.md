@@ -1,40 +1,19 @@
-# Assignment 1: Hadoop MapReduce
+[Course overview](../)
 
-## Overview
-This assignment was completed for the Large Scale Data Management subject during my MSc studies.
+# Batch processing with Hadoop
 
-The assignment focused on using Hadoop, HDFS, Docker, and MapReduce to process large-scale text and CSV data.
+Count words in Dracula and compare Spotify danceability by country and month.
 
-The project was divided into two parts:
-- Part 1: WordCount MapReduce job using the novel Dracula
-- Part 2: Spotify danceability analysis using a custom MapReduce program
+[Read the report](Large_Scale_Data_Management_Assignment_1_Report.pdf) | [Word counts](MapReduceOutputs/DraculaWordCountOutput.txt) | [Spotify results](MapReduceOutputs/SpotifyPart2Output.txt)
 
-## Project Purpose
-The purpose of this assignment was to practise distributed data processing using Hadoop MapReduce and understand how large datasets can be stored and processed using HDFS.
+## Reading the output
 
-## Technologies Used
-- Java
-- Hadoop
-- HDFS
-- MapReduce
-- Docker
-- Maven
-- CSV data processing
-- Distributed systems concepts
+For the AE group in October 2023, the highest danceability score was 0.927 against a group average of 0.657. The [aggregation code](SpotifyMapReduce/SpotifyDanceability.java) carries a sum and count as well as a maximum and song name. This allows partial groups of different sizes to merge without averaging their averages.
 
-## Project Files
-- `Large_Scale_Data_Management_Assignment_1_Report.pdf` — final assignment report
-- `DriverSpotify.java` — Hadoop driver class for the Spotify MapReduce job
-- `SpotifyDanceability.java` — Mapper, Combiner, Reducer, and custom Writable logic for Spotify analysis
-- `Dracula.txt` — input text file used for WordCount
-- `universal_top_spotify_songs.csv` — Spotify dataset used for Part 2
-- `DraculaWordCountOutput.txt` — output from the Dracula WordCount job
-- `SpotifyPart2Output.txt` — output from the Spotify danceability job
-- `DraculaWordCountTerminalLog.txt` — terminal execution log for Part 1
-- `SpotifyPart2TerminalLog.txt` — terminal execution log for Part 2
-- `README.md` — project documentation
+See the [job driver](SpotifyMapReduce/DriverSpotify.java) for Hadoop configuration. The [novel](SrcFiles/Dracula.txt) is included. The Spotify batch input needs to be supplied separately.
 
-## Part 1: Dracula WordCount
+## Word count
+
 The first part used the text of the Gothic horror novel *Dracula* as input data.
 
 The process included:
@@ -60,16 +39,3 @@ The Java implementation included:
 - A custom Writable for partial aggregation
 - A Combiner to reduce intermediate data
 - A Reducer to calculate the final maximum and average danceability
-
-## What I Learned
-- How to work with HDFS
-- How to run Hadoop inside Docker containers
-- How MapReduce jobs are structured
-- How to write Mapper and Reducer logic in Java
-- How to process text data with WordCount
-- How to process CSV data using MapReduce
-- How to use Maven to build Hadoop Java projects
-- How distributed processing handles large-scale data
-
-## Academic Context
-This project was completed as part of my MSc studies in the Large Scale Data Management subject.

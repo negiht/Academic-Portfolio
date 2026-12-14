@@ -1,12 +1,12 @@
-# MSc Projects
+[Academic portfolio](../)
 
-This folder contains my Master's degree projects.
+# MSc Data Science
 
-## Coursework
-
-- [Numerical Optimization and Large-Scale Linear Algebra](Numerical-Optimization-and-Large-Scale-Linear-Algebra/) — Least squares, sparse PageRank and SVD digit classification
-- [Text Analytics](Text-Analytics/) — N-gram language models, sentiment classification and part-of-speech tagging with PyTorch and BERT
-- [Large-Scale Data Management](Large-Scale-Data-Management/)
-- [Machine Learning and Computational Statistics](Machine-Learning-and-Computational-Statistics/)
-- [Practical Data Science](Practical-Data-Science/)
-- [Probability and Statistics for Data Science](Probability-and-Statistics-for-Data-Science/)
+| Course | Projects |
+| --- | --- |
+| [Numerical Optimization and Large-Scale Linear Algebra](Numerical-Optimization-and-Large-Scale-Linear-Algebra/) | Lighting optimization, sparse PageRank and SVD digit recognition |
+| [Text Analytics](Text-Analytics/) | Language models, recurrent networks, CNNs and BERT |
+| [Machine Learning and Computational Statistics](Machine-Learning-and-Computational-Statistics/) | Spectral unmixing and land-cover classification |
+| [Large-Scale Data Management](Large-Scale-Data-Management/) | Hadoop batch jobs and Kafka, Spark and Cassandra streaming |
+| [Practical Data Science](Practical-Data-Science/) | Environmental indicators, media bias and risky choices |
+| [Probability and Statistics for Data Science](Probability-and-Statistics-for-Data-Science/) | Simulation, confidence intervals and regression in R |

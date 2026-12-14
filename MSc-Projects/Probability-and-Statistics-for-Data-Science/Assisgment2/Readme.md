@@ -1,30 +1,14 @@
-# Assignment 2: Statistical Analysis and Modelling in R
+[Course overview](../)
 
-## Overview
-This assignment was completed for the Probability and Statistics for Data Science subject during my MSc studies.
+# Applied statistical modelling
 
-The assignment focused on applying statistical analysis and modelling methods to different datasets. The work included descriptive statistics, data visualization, hypothesis testing, ANOVA, regression modelling, logistic regression, and count-data modelling.
+Choose statistical tests and regression models for five applied questions.
 
-## Project Purpose
-The purpose of this assignment was to practise statistical reasoning and apply probability and statistics methods to real data analysis problems.
+[Read the full report](Assignment2.pdf)
 
-## Technologies Used
-- R
-- RStudio
-- Statistical analysis
-- Data visualization
-- Hypothesis testing
-- ANOVA
-- Linear regression
-- Logistic regression
-- Poisson regression
-- Negative Binomial regression
+The PDF contains the completed analysis. Standalone R scripts are unavailable for this assignment.
 
-## Project Files
-- `Assignment2.pdf` — final assignment report with analysis, results, plots, and conclusions
-- `README.md` — project documentation
-
-## Main Topics
+## Guide to the exercises
 
 ### Exercise 1: Recall Ability and Experience Level
 This exercise analysed whether recall ability differs between novice, advanced, and proficient players.
@@ -83,18 +67,3 @@ The analysis included:
 - Model comparison using AIC
 
 The results showed a strong negative association between vaccination coverage and Covid-19 mortality.
-
-## Note
-The original R files for this assignment are not currently available. The final PDF report is included as evidence of the completed analysis.
-
-## What I Learned
-- How to apply statistical tests to real datasets
-- How to choose appropriate statistical models
-- How to check model assumptions
-- How to interpret ANOVA and regression results
-- How to use logistic regression for binary outcomes
-- How to use count-data models such as Poisson and Negative Binomial regression
-- How to communicate statistical findings clearly in a report
-
-## Academic Context
-This project was completed as part of my MSc studies in the Probability and Statistics for Data Science subject.

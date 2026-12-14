@@ -1,60 +1,27 @@
-# Assignment 2: Kafka, Spark Streaming and Cassandra Pipeline
+[Course overview](../)
 
-## Overview
-This assignment was completed for the Large Scale Data Management subject during my MSc studies.
+# Streaming Spotify events
 
-The assignment focused on building a streaming data pipeline using Apache Kafka, Apache Spark Structured Streaming, and Apache Cassandra.
+Enrich simulated listening events with song metadata and persist the results in Cassandra.
 
-The goal of the project was to simulate a stream of Spotify listening events, process and enrich the stream using Spark, and persist the final records into Cassandra.
+[Report](Report/Report.pdf) | [Notebook](Report/Report.ipynb) | [CQL results](Cassandra/CQL%20query%20results.txt) | [Sample rows](Cassandra/Cassandra%20persisted%20lines%20sample.txt)
 
-## Project Purpose
-The purpose of this assignment was to practise large-scale streaming data management and understand how modern distributed systems work together in a data pipeline.
+## Pipeline
 
-## Technologies Used
-- Python
-- Apache Kafka
-- Apache Spark Structured Streaming
-- Apache Cassandra
-- PySpark
-- CQL
-- Docker / local distributed environment
-- CSV data processing
-- Streaming data processing
+```mermaid
+flowchart LR
+    A[Python producer] --> B[Kafka]
+    B --> C[Spark Structured Streaming]
+    D[Song metadata] --> C
+    C --> E[Cassandra]
+```
 
-## Project Files
-- `Report.ipynb` — notebook version of the assignment report
-- `Report.pdf` — exported assignment report
-- `producer.py` — Kafka producer that simulates Spotify listening events
-- `spark_stream_to_cassandra.py` — Spark Structured Streaming consumer that enriches and writes data to Cassandra
-- `spotify-songs.csv` — Spotify songs dataset used for enrichment
-- `Cassandra persisted lines sample.txt` — sample persisted rows from Cassandra
-- `CQL query results.txt` — Cassandra query results
-- `README.md` — project documentation
+The [producer](Scripts/producer.py) publishes to `spotify_songs`. The [Spark job](Scripts/spark_stream_to_cassandra.py) reads new messages and processes batches on a 30-second trigger.
 
-## Part 1: Kafka Producer
-The first part created a Python Kafka producer that simulates song listening events.
+Before running locally, align both scripts with the [metadata CSV](data/spotify-songs.csv). The Spark script expects `/vagrant/spotify-songs.csv` and Kafka at `localhost:29092`. Configure Cassandra and the Spark connectors, then start the consumer before generating events because the stream starts at the latest offsets.
 
-The producer:
-- Reads song names from `spotify-songs.csv`
-- Generates fake users using Faker
-- Adds my name to the generated users
-- Creates listening events with `person_name`, `song_name`, and `listened_at`
-- Sends the events to the Kafka topic `spotify_songs`
+## Cassandra data model
 
-## Part 2: Spark Streaming Consumer
-The second part created a PySpark Structured Streaming script.
-
-The Spark script:
-- Reads streaming messages from Kafka
-- Parses JSON event data
-- Converts timestamps
-- Creates an hourly listening key
-- Reads the static Spotify CSV dataset
-- Joins streaming events with song metadata
-- Enriches events with audio features such as danceability, energy, loudness, valence, and tempo
-- Writes the enriched records to Cassandra
-
-## Cassandra Data Model
 The Cassandra table was designed to store listening history by person and hour.
 
 The table supports queries such as:
@@ -69,16 +36,3 @@ The assignment included CQL queries to check the stored data.
 Example queries included:
 - Calculating average danceability for a specific person and hour
 - Listing songs listened to by a person during a specific hour
-
-## What I Learned
-- How to simulate streaming data with Kafka
-- How to build a Kafka producer in Python
-- How Spark Structured Streaming consumes Kafka messages
-- How to enrich streaming data with a static dataset
-- How to write streaming data into Cassandra
-- How to design a Cassandra table for query-based access patterns
-- How to query Cassandra using CQL
-- How Kafka, Spark, and Cassandra work together in a large-scale data pipeline
-
-## Academic Context
-This project was completed as part of my MSc studies in the Large Scale Data Management subject.

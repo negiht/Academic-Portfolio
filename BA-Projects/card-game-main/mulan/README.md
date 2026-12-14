@@ -1,30 +1,13 @@
-# Card Game
+[Software projects](../../) / C++17 / SGG
 
-## Overview
-This project was completed during my Bachelor’s degree studies. The goal was to create a card game using C++.
+# Card game architecture
 
-The project used a simple graphics library provided by the professor. My task was to use that library to design and implement the game logic and functionality.
+Organize a turn into selection, targeting, effect resolution and end phases.
 
-## Technologies Used
-- C++
-- Simple graphics library provided by the professor
-- Object-oriented programming
-- Basic graphics
-- Game development concepts
+## Code guide
 
-## Main Features
-- Card game implementation
-- Basic graphical interface
-- User interaction
-- Game rules and logic
-- Class-based C++ structure
+Start with [the entry point](src/main.cpp) and [game loop](src/game.cpp). Compare [phase logic](src/phases/) with [view implementations](src/views/) to see how each interaction is rendered. The [resource registry](src/resource_registry.cpp) manages shared assets.
 
-## What I Learned
-- How to build a game using C++
-- How to work with a provided graphics library
-- How to design game logic
-- How to organize code using classes and functions
-- How to connect program logic with simple graphics
+## Build context
 
-## Academic Context
-This project was completed as part of my BA studies.
+The [CMake configuration](CMakeLists.txt) specifies CMake 3.18 or later, C++17 and the course-provided Simple Graphics Library. It links the bundled Windows library `3rdparty/lib/sggd.lib`. Use a compatible Windows toolchain and keep the [assets](assets/) available at runtime.

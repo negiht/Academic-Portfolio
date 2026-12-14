@@ -1,33 +1,11 @@
-# MIPS32 Project
+[Software projects](../../) / Assembly
 
-## Overview
-This project was completed during my Bachelor’s degree studies for the Computer Architecture course.
+# Parity checks in MIPS32
 
-The project was written in MIPS32 Assembly. It reads a 12-digit code word and checks whether there is an error in the code word using parity-check logic.
+Check a 12-bit codeword using four overlapping parity groups.
 
-## Project Purpose
-The purpose of this project was to practise low-level programming and understand how data is stored, accessed, and processed at assembly level.
+## Trace the algorithm
 
-## Technologies Used
-- MIPS32 Assembly
-- MARS / SPIM simulator
-- Computer architecture concepts
-- Registers and memory addressing
-- Branching and loops
+Open [Project1.asm](Project1.asm) in a MIPS simulator such as MARS. The data section lists the positions covered by each parity check. Each list ends with a sentinel value of -1.
 
-## Main Features
-- Reads a 12-digit code word from user input
-- Stores input values in memory
-- Uses arrays for parity-check positions
-- Checks parity groups for possible errors
-- Displays whether the code word has an error or not
-
-## What I Learned
-- How to write programs in MIPS32 Assembly
-- How registers are used in low-level programming
-- How to work with memory and arrays in Assembly
-- How loops and branches work at machine level
-- How parity-check logic can be implemented
-
-## Academic Context
-This project was completed as part of my BA studies in the Computer Architecture course.
+Compare an all-zero word with one that has a single bit set at position 3. Position 3 appears in the first two groups, so changing it affects both checks. Step through the loops to see how the program chooses its final message.

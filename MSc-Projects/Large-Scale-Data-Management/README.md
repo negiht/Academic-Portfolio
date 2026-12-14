@@ -1,45 +1,10 @@
-# Large Scale Data Management
+[MSc projects](../)
 
-## Overview
-This folder contains assignments and projects completed for the Large Scale Data Management subject during my MSc studies.
+# Large-Scale Data Management
 
-The subject focused on the design, storage, processing, and management of large-scale data systems. It covered distributed file systems, distributed processing frameworks, NoSQL databases, and scalable storage architectures.
+The batch job summarizes a fixed collection. The streaming job processes new events as they arrive. Both guides link to saved output so the results can be inspected without a running cluster.
 
-## Topics Covered
-- Large-scale data systems
-- Distributed storage
-- HDFS
-- Google File System (GFS)
-- Apache Spark
-- MapReduce concepts
-- NoSQL databases
-- DynamoDB
-- Column stores
-- Key-value stores
-- Distributed databases
-- Fault tolerance
-- Replication
-- Scalability
-- Data partitioning
-
-## Tools and Technologies
-- HDFS / distributed file systems
-- Apache Spark
-- NoSQL databases
-- DynamoDB concepts
-- Column-oriented storage
-- Distributed data processing
-- Big data architectures
-
-## Assignments
-Assignments for this subject will be organized in separate folders.
-
-Example structure:
-
-```text
-Large-Scale-Data-Management/
-├── Assignment-1/
-│   └── README.md
-├── Assignment-2/
-│   └── README.md
-└── README.md
+| Project | Focus |
+| --- | --- |
+| [Batch processing with Hadoop](Assignment1/) | Count words in Dracula and compare Spotify danceability by country and month. |
+| [Streaming Spotify events](Assignment%202/) | Enrich simulated listening events with song metadata and persist the results in Cassandra. |

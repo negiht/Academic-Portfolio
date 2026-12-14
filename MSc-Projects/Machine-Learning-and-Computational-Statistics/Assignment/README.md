@@ -1,51 +1,26 @@
-# Assignment 1: Hyperspectral Image Analysis
+[Course overview](../) | [Notebook](Assignment.ipynb) | [Open in Colab](https://colab.research.google.com/github/negiht/Academic-Portfolio/blob/main/MSc-Projects/Machine-Learning-and-Computational-Statistics/Assignment/Assignment.ipynb)
 
-## Overview
-This assignment was completed for the Machine Learning and Computational Statistics subject during my MSc studies.
+# Hyperspectral analysis of Salinas
 
-The assignment focused on hyperspectral image analysis using the Salinas dataset. The work included spectral unmixing, reconstruction error comparison, and classification of hyperspectral pixels.
+Estimate material proportions in mixed pixels and classify land cover from spectral measurements.
 
-## Project Purpose
-The purpose of this assignment was to apply machine learning and computational statistics methods to hyperspectral image data.
+[PDF report](Assignment.pdf) | [Spectral cube](Salinas_cube.mat) | [Endmembers](Salinas_endmembers.mat) | [Ground truth](Salinas_ground_truth.mat) | [Classification labels](classification_labels.mat)
 
-The project explored how spectral signatures can be used to estimate material abundance and classify pixels into different land-cover or material classes.
+## Selected test results
 
-## Technologies Used
-- Python
-- Jupyter Notebook
-- NumPy
-- SciPy
-- Matplotlib
-- Scikit-learn
-- MATLAB `.mat` files
-- Machine learning
-- Computational statistics
+| Model | Recorded accuracy |
+| --- | ---: |
+| 3-nearest neighbors | 98.66% |
+| Linear discriminant analysis with shrinkage | 98.52% |
 
-## Project Files
-- `Assignment.ipynb` — Jupyter Notebook containing the implementation
-- `Assignment.pdf` — exported assignment report with results and visualizations
-- `classification_labels.mat` — training, test, and operational labels
-- `Salinas_cube.mat` — hyperspectral image cube
-- `Salinas_endmembers.mat` — endmember spectral signatures
-- `Salinas_ground_truth.mat` — ground truth class labels
-- `README.md` — project documentation
+These scores come from the saved test cells. The difference is 0.14 percentage points on this split. Reconstruction error answers a separate question about how closely a mixture reproduces a measured spectrum.
 
-## Main Topics
-- Hyperspectral image analysis
-- Spectral unmixing
-- Endmember spectral signatures
-- Abundance map estimation
-- Reconstruction error
-- Least Squares
-- Non-negative Least Squares
-- Fully Constrained Least Squares
-- LASSO regularization
-- Pixel classification
-- Confusion matrices
-- Cross-validation
-- Classification accuracy
+## Notebook setup
 
-## Part 1: Spectral Unmixing
+Keep all four MAT files beside the notebook. Use NumPy, SciPy, Matplotlib, seaborn, scikit-learn and PySptools with CVXOPT for fully constrained least squares. Upload the MAT files separately when using Colab.
+
+## Spectral unmixing
+
 The first part of the assignment focused on estimating abundance maps from hyperspectral data.
 
 The following methods were compared:
@@ -75,15 +50,3 @@ The classifiers were evaluated using:
 The final part compared the results from spectral unmixing and classification.
 
 Spectral unmixing provides fractional information about material composition, while classification assigns a single class label to each pixel. The assignment compared how both approaches can be useful for interpreting hyperspectral images.
-
-## What I Learned
-- How to work with hyperspectral image data
-- How to load and process MATLAB `.mat` files in Python
-- How spectral unmixing estimates material abundance
-- How reconstruction error can be used to compare models
-- How to apply classification algorithms to high-dimensional spectral data
-- How to evaluate classifiers using cross-validation and confusion matrices
-- How machine learning methods can be used for remote sensing data
-
-## Academic Context
-This project was completed as part of my MSc studies in the Machine Learning and Computational Statistics subject.
