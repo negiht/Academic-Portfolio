@@ -1,0 +1,13 @@
+jupyterlab
+numpy
+pandas
+matplotlib
+scikit-learn
+nltk
+gensim
+conllu
+torch
+transformers
+datasets
+evaluate
+accelerate
